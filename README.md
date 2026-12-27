@@ -1,7 +1,7 @@
 <!-- <h1>Hi there 👋 my name is Ersin</h1> -->
 
 <p>
-Full-stack web developer and Linux sysadmin based in Constanța, Romania. I build fast web applications, custom APIs, and self-hosted infrastructure.
+Full-stack web developer and Linux sysadmin
 </p>
 
 **Frontend:** React, Next.js, TypeScript/JavaScript, Tailwind CSS, Chakra UI, MUI
