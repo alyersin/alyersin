@@ -4,13 +4,9 @@
 Full-stack web developer and Linux sysadmin
 </p>
 
-**Frontend:** React, Next.js, TypeScript/JavaScript, Tailwind CSS, Chakra UI, MUI
-**Backend & Data:** Node.js, Express, PostgreSQL, MySQL, Redis, Firebase
-**Infrastructure:** Linux, Docker, Nginx/Caddy, self-hosting, automation, CI/CD
-
 * 📍 Constanța, Romania  
 * 📧 You can contact me at <a href="mailto:alyersin@yahoo.com">alyersin@yahoo.com</a>
-* 🌐 Homepage: <a href="https://www.ersin.home.ro" target="_blank">www.ersin.home.ro</a>
+
 
 ---
 
