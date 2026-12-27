@@ -1,14 +1,12 @@
 <!-- <h1>Hi there 👋 my name is Ersin</h1> -->
 
-# Hi there 👋 I'm Ersin
-
 <p>
-Passionate about building fast, modern web applications and optimizing developer workflows. 
+Full-stack web developer and Linux sysadmin based in Constanța, Romania. I build fast web applications, custom APIs, and self-hosted infrastructure.
 </p>
 
-🔹 **Frontend Developer:** React, Next.js, Tailwind CSS, Chakra UI, MUI  
-🔹 **Backend & Databases:** Node.js, ExpressJS, MySQL, PostgreSQL, Firebase  
-🔹 **Linux Sysadmin:** Server setup, self-hosting, automation, Docker, CI/CD
+**Frontend:** React, Next.js, TypeScript/JavaScript, Tailwind CSS, Chakra UI, MUI
+**Backend & Data:** Node.js, Express, PostgreSQL, MySQL, Redis, Firebase
+**Infrastructure:** Linux, Docker, Nginx/Caddy, self-hosting, automation, CI/CD
 
 * 📍 Constanța, Romania  
 * 📧 You can contact me at <a href="mailto:alyersin@yahoo.com">alyersin@yahoo.com</a>
